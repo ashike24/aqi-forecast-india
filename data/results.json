@@ -1,0 +1,1610 @@
+{
+ "n_origins": 52,
+ "first_origin": "2025-12-27",
+ "last_origin": "2026-12-19",
+ "rows_per_model": 728,
+ "best_model": "timesfm_2p5",
+ "best_model_rule": "lowest mean MASE over both cities and all horizons",
+ "overall": [
+  {
+   "model": "seasonal_naive",
+   "MAE": 30.76272,
+   "RMSE": 42.91013,
+   "MASE": 1.281253,
+   "CRPS": 21.32646,
+   "coverage80": 0.747253
+  },
+  {
+   "model": "persistence",
+   "MAE": 26.76353,
+   "RMSE": 38.015781,
+   "MASE": 1.122999,
+   "CRPS": 18.312692,
+   "coverage80": 0.723901
+  },
+  {
+   "model": "climatology",
+   "MAE": 23.864947,
+   "RMSE": 33.487412,
+   "MASE": 0.984817,
+   "CRPS": 16.594604,
+   "coverage80": 0.667582
+  },
+  {
+   "model": "lightgbm",
+   "MAE": 22.37089,
+   "RMSE": 31.209936,
+   "MASE": 0.92814,
+   "CRPS": 14.789473,
+   "coverage80": 0.645604
+  },
+  {
+   "model": "chronos_bolt_small",
+   "MAE": 22.57367,
+   "RMSE": 31.536365,
+   "MASE": 0.943517,
+   "CRPS": 14.299973,
+   "coverage80": 0.762363
+  },
+  {
+   "model": "chronos_bolt_base",
+   "MAE": 22.341263,
+   "RMSE": 31.502926,
+   "MASE": 0.933694,
+   "CRPS": 14.157401,
+   "coverage80": 0.766484
+  },
+  {
+   "model": "timesfm_2p5",
+   "MAE": 21.469701,
+   "RMSE": 30.016588,
+   "MASE": 0.894846,
+   "CRPS": 13.69246,
+   "coverage80": 0.755495
+  }
+ ],
+ "by_city": [
+  {
+   "city": "Delhi",
+   "model": "seasonal_naive",
+   "MAE": 34.530824,
+   "RMSE": 47.211207,
+   "MASE": 1.254283,
+   "CRPS": 24.14631,
+   "coverage80": 0.736264
+  },
+  {
+   "city": "Kanpur",
+   "model": "seasonal_naive",
+   "MAE": 26.994615,
+   "RMSE": 38.1269,
+   "MASE": 1.308224,
+   "CRPS": 18.506611,
+   "coverage80": 0.758242
+  },
+  {
+   "city": "Delhi",
+   "model": "persistence",
+   "MAE": 28.604368,
+   "RMSE": 41.705461,
+   "MASE": 1.037742,
+   "CRPS": 20.016845,
+   "coverage80": 0.769231
+  },
+  {
+   "city": "Kanpur",
+   "model": "persistence",
+   "MAE": 24.922692,
+   "RMSE": 33.927182,
+   "MASE": 1.208256,
+   "CRPS": 16.608538,
+   "coverage80": 0.678571
+  },
+  {
+   "city": "Delhi",
+   "model": "climatology",
+   "MAE": 28.551983,
+   "RMSE": 38.856884,
+   "MASE": 1.038545,
+   "CRPS": 20.121399,
+   "coverage80": 0.662088
+  },
+  {
+   "city": "Kanpur",
+   "model": "climatology",
+   "MAE": 19.177911,
+   "RMSE": 27.073161,
+   "MASE": 0.931089,
+   "CRPS": 13.067808,
+   "coverage80": 0.673077
+  },
+  {
+   "city": "Delhi",
+   "model": "lightgbm",
+   "MAE": 25.795277,
+   "RMSE": 35.204701,
+   "MASE": 0.936951,
+   "CRPS": 16.95652,
+   "coverage80": 0.645604
+  },
+  {
+   "city": "Kanpur",
+   "model": "lightgbm",
+   "MAE": 18.946503,
+   "RMSE": 26.622346,
+   "MASE": 0.91933,
+   "CRPS": 12.622427,
+   "coverage80": 0.645604
+  },
+  {
+   "city": "Delhi",
+   "model": "chronos_bolt_small",
+   "MAE": 24.742558,
+   "RMSE": 34.911396,
+   "MASE": 0.898374,
+   "CRPS": 15.676655,
+   "coverage80": 0.802198
+  },
+  {
+   "city": "Kanpur",
+   "model": "chronos_bolt_small",
+   "MAE": 20.404782,
+   "RMSE": 27.753902,
+   "MASE": 0.98866,
+   "CRPS": 12.923291,
+   "coverage80": 0.722527
+  },
+  {
+   "city": "Delhi",
+   "model": "chronos_bolt_base",
+   "MAE": 24.517139,
+   "RMSE": 34.967852,
+   "MASE": 0.889875,
+   "CRPS": 15.631197,
+   "coverage80": 0.813187
+  },
+  {
+   "city": "Kanpur",
+   "model": "chronos_bolt_base",
+   "MAE": 20.165387,
+   "RMSE": 27.606485,
+   "MASE": 0.977514,
+   "CRPS": 12.683605,
+   "coverage80": 0.71978
+  },
+  {
+   "city": "Delhi",
+   "model": "timesfm_2p5",
+   "MAE": 24.032907,
+   "RMSE": 33.503637,
+   "MASE": 0.872973,
+   "CRPS": 15.350761,
+   "coverage80": 0.782967
+  },
+  {
+   "city": "Kanpur",
+   "model": "timesfm_2p5",
+   "MAE": 18.906495,
+   "RMSE": 26.067172,
+   "MASE": 0.916718,
+   "CRPS": 12.034159,
+   "coverage80": 0.728022
+  }
+ ],
+ "by_city_horizon": [
+  {
+   "city": "Delhi",
+   "model": "seasonal_naive",
+   "h": 1,
+   "MAE": 38.100962,
+   "RMSE": 50.384879,
+   "MASE": 1.384361,
+   "CRPS": 25.523333,
+   "coverage80": 0.711538
+  },
+  {
+   "city": "Delhi",
+   "model": "seasonal_naive",
+   "h": 2,
+   "MAE": 34.011923,
+   "RMSE": 45.577874,
+   "MASE": 1.234669,
+   "CRPS": 23.844987,
+   "coverage80": 0.730769
+  },
+  {
+   "city": "Delhi",
+   "model": "seasonal_naive",
+   "h": 3,
+   "MAE": 34.792308,
+   "RMSE": 47.440126,
+   "MASE": 1.264097,
+   "CRPS": 24.553031,
+   "coverage80": 0.711538
+  },
+  {
+   "city": "Delhi",
+   "model": "seasonal_naive",
+   "h": 4,
+   "MAE": 34.576538,
+   "RMSE": 49.785084,
+   "MASE": 1.254014,
+   "CRPS": 25.424553,
+   "coverage80": 0.730769
+  },
+  {
+   "city": "Delhi",
+   "model": "seasonal_naive",
+   "h": 5,
+   "MAE": 34.900769,
+   "RMSE": 46.526759,
+   "MASE": 1.267166,
+   "CRPS": 24.669828,
+   "coverage80": 0.769231
+  },
+  {
+   "city": "Delhi",
+   "model": "seasonal_naive",
+   "h": 6,
+   "MAE": 31.130192,
+   "RMSE": 42.172419,
+   "MASE": 1.130385,
+   "CRPS": 21.241121,
+   "coverage80": 0.75
+  },
+  {
+   "city": "Delhi",
+   "model": "seasonal_naive",
+   "h": 7,
+   "MAE": 34.203077,
+   "RMSE": 48.103384,
+   "MASE": 1.245288,
+   "CRPS": 23.767318,
+   "coverage80": 0.75
+  },
+  {
+   "city": "Kanpur",
+   "model": "seasonal_naive",
+   "h": 1,
+   "MAE": 28.594808,
+   "RMSE": 38.16756,
+   "MASE": 1.386717,
+   "CRPS": 18.7136,
+   "coverage80": 0.692308
+  },
+  {
+   "city": "Kanpur",
+   "model": "seasonal_naive",
+   "h": 2,
+   "MAE": 25.502692,
+   "RMSE": 35.529803,
+   "MASE": 1.233339,
+   "CRPS": 17.045113,
+   "coverage80": 0.846154
+  },
+  {
+   "city": "Kanpur",
+   "model": "seasonal_naive",
+   "h": 3,
+   "MAE": 26.453654,
+   "RMSE": 41.145386,
+   "MASE": 1.27725,
+   "CRPS": 18.188114,
+   "coverage80": 0.826923
+  },
+  {
+   "city": "Kanpur",
+   "model": "seasonal_naive",
+   "h": 4,
+   "MAE": 26.697115,
+   "RMSE": 40.623866,
+   "MASE": 1.290914,
+   "CRPS": 18.590881,
+   "coverage80": 0.769231
+  },
+  {
+   "city": "Kanpur",
+   "model": "seasonal_naive",
+   "h": 5,
+   "MAE": 26.736346,
+   "RMSE": 36.938266,
+   "MASE": 1.298765,
+   "CRPS": 19.407127,
+   "coverage80": 0.730769
+  },
+  {
+   "city": "Kanpur",
+   "model": "seasonal_naive",
+   "h": 6,
+   "MAE": 22.61,
+   "RMSE": 32.207264,
+   "MASE": 1.098237,
+   "CRPS": 16.038118,
+   "coverage80": 0.807692
+  },
+  {
+   "city": "Kanpur",
+   "model": "seasonal_naive",
+   "h": 7,
+   "MAE": 32.367692,
+   "RMSE": 41.370392,
+   "MASE": 1.572345,
+   "CRPS": 21.563322,
+   "coverage80": 0.634615
+  },
+  {
+   "city": "Delhi",
+   "model": "persistence",
+   "h": 1,
+   "MAE": 15.154423,
+   "RMSE": 20.407643,
+   "MASE": 0.550316,
+   "CRPS": 10.627635,
+   "coverage80": 0.826923
+  },
+  {
+   "city": "Delhi",
+   "model": "persistence",
+   "h": 2,
+   "MAE": 23.8475,
+   "RMSE": 33.308255,
+   "MASE": 0.864451,
+   "CRPS": 16.497188,
+   "coverage80": 0.807692
+  },
+  {
+   "city": "Delhi",
+   "model": "persistence",
+   "h": 3,
+   "MAE": 28.698462,
+   "RMSE": 41.918579,
+   "MASE": 1.039459,
+   "CRPS": 20.040009,
+   "coverage80": 0.788462
+  },
+  {
+   "city": "Delhi",
+   "model": "persistence",
+   "h": 4,
+   "MAE": 32.953654,
+   "RMSE": 50.793464,
+   "MASE": 1.191833,
+   "CRPS": 23.855347,
+   "coverage80": 0.75
+  },
+  {
+   "city": "Delhi",
+   "model": "persistence",
+   "h": 5,
+   "MAE": 33.52,
+   "RMSE": 46.612815,
+   "MASE": 1.214582,
+   "CRPS": 23.968071,
+   "coverage80": 0.711538
+  },
+  {
+   "city": "Delhi",
+   "model": "persistence",
+   "h": 6,
+   "MAE": 31.853462,
+   "RMSE": 42.7279,
+   "MASE": 1.158263,
+   "CRPS": 21.362346,
+   "coverage80": 0.75
+  },
+  {
+   "city": "Delhi",
+   "model": "persistence",
+   "h": 7,
+   "MAE": 34.203077,
+   "RMSE": 48.103384,
+   "MASE": 1.245288,
+   "CRPS": 23.767318,
+   "coverage80": 0.75
+  },
+  {
+   "city": "Kanpur",
+   "model": "persistence",
+   "h": 1,
+   "MAE": 14.856923,
+   "RMSE": 19.488468,
+   "MASE": 0.719355,
+   "CRPS": 9.691035,
+   "coverage80": 0.673077
+  },
+  {
+   "city": "Kanpur",
+   "model": "persistence",
+   "h": 2,
+   "MAE": 23.123846,
+   "RMSE": 30.904625,
+   "MASE": 1.11869,
+   "CRPS": 15.510633,
+   "coverage80": 0.634615
+  },
+  {
+   "city": "Kanpur",
+   "model": "persistence",
+   "h": 3,
+   "MAE": 24.799423,
+   "RMSE": 33.176478,
+   "MASE": 1.199975,
+   "CRPS": 16.135899,
+   "coverage80": 0.730769
+  },
+  {
+   "city": "Kanpur",
+   "model": "persistence",
+   "h": 4,
+   "MAE": 23.942308,
+   "RMSE": 32.216003,
+   "MASE": 1.160219,
+   "CRPS": 15.85574,
+   "coverage80": 0.711538
+  },
+  {
+   "city": "Kanpur",
+   "model": "persistence",
+   "h": 5,
+   "MAE": 26.766731,
+   "RMSE": 36.184362,
+   "MASE": 1.300069,
+   "CRPS": 17.978573,
+   "coverage80": 0.730769
+  },
+  {
+   "city": "Kanpur",
+   "model": "persistence",
+   "h": 6,
+   "MAE": 28.601923,
+   "RMSE": 39.536218,
+   "MASE": 1.387141,
+   "CRPS": 19.524567,
+   "coverage80": 0.634615
+  },
+  {
+   "city": "Kanpur",
+   "model": "persistence",
+   "h": 7,
+   "MAE": 32.367692,
+   "RMSE": 41.370392,
+   "MASE": 1.572345,
+   "CRPS": 21.563322,
+   "coverage80": 0.634615
+  },
+  {
+   "city": "Delhi",
+   "model": "climatology",
+   "h": 1,
+   "MAE": 31.630429,
+   "RMSE": 42.169054,
+   "MASE": 1.152667,
+   "CRPS": 22.407524,
+   "coverage80": 0.634615
+  },
+  {
+   "city": "Delhi",
+   "model": "climatology",
+   "h": 2,
+   "MAE": 29.142063,
+   "RMSE": 37.51035,
+   "MASE": 1.061032,
+   "CRPS": 20.255896,
+   "coverage80": 0.634615
+  },
+  {
+   "city": "Delhi",
+   "model": "climatology",
+   "h": 3,
+   "MAE": 29.225458,
+   "RMSE": 37.865792,
+   "MASE": 1.062609,
+   "CRPS": 19.929842,
+   "coverage80": 0.615385
+  },
+  {
+   "city": "Delhi",
+   "model": "climatology",
+   "h": 4,
+   "MAE": 25.215681,
+   "RMSE": 40.019104,
+   "MASE": 0.91267,
+   "CRPS": 18.790323,
+   "coverage80": 0.711538
+  },
+  {
+   "city": "Delhi",
+   "model": "climatology",
+   "h": 5,
+   "MAE": 26.444944,
+   "RMSE": 37.921393,
+   "MASE": 0.962278,
+   "CRPS": 19.598453,
+   "coverage80": 0.673077
+  },
+  {
+   "city": "Delhi",
+   "model": "climatology",
+   "h": 6,
+   "MAE": 27.025331,
+   "RMSE": 36.214416,
+   "MASE": 0.982446,
+   "CRPS": 18.828721,
+   "coverage80": 0.711538
+  },
+  {
+   "city": "Delhi",
+   "model": "climatology",
+   "h": 7,
+   "MAE": 31.179975,
+   "RMSE": 39.986046,
+   "MASE": 1.136116,
+   "CRPS": 21.039037,
+   "coverage80": 0.653846
+  },
+  {
+   "city": "Kanpur",
+   "model": "climatology",
+   "h": 1,
+   "MAE": 20.490971,
+   "RMSE": 26.852015,
+   "MASE": 0.996054,
+   "CRPS": 13.541388,
+   "coverage80": 0.634615
+  },
+  {
+   "city": "Kanpur",
+   "model": "climatology",
+   "h": 2,
+   "MAE": 18.706308,
+   "RMSE": 27.16144,
+   "MASE": 0.907125,
+   "CRPS": 12.786259,
+   "coverage80": 0.653846
+  },
+  {
+   "city": "Kanpur",
+   "model": "climatology",
+   "h": 3,
+   "MAE": 20.222727,
+   "RMSE": 29.483683,
+   "MASE": 0.979525,
+   "CRPS": 13.985613,
+   "coverage80": 0.653846
+  },
+  {
+   "city": "Kanpur",
+   "model": "climatology",
+   "h": 4,
+   "MAE": 18.209137,
+   "RMSE": 27.53259,
+   "MASE": 0.883646,
+   "CRPS": 12.593478,
+   "coverage80": 0.692308
+  },
+  {
+   "city": "Kanpur",
+   "model": "climatology",
+   "h": 5,
+   "MAE": 18.331375,
+   "RMSE": 25.539783,
+   "MASE": 0.891037,
+   "CRPS": 12.449023,
+   "coverage80": 0.653846
+  },
+  {
+   "city": "Kanpur",
+   "model": "climatology",
+   "h": 6,
+   "MAE": 16.254431,
+   "RMSE": 22.258553,
+   "MASE": 0.790071,
+   "CRPS": 10.827256,
+   "coverage80": 0.769231
+  },
+  {
+   "city": "Kanpur",
+   "model": "climatology",
+   "h": 7,
+   "MAE": 22.030427,
+   "RMSE": 29.94767,
+   "MASE": 1.070165,
+   "CRPS": 15.291637,
+   "coverage80": 0.653846
+  },
+  {
+   "city": "Delhi",
+   "model": "lightgbm",
+   "h": 1,
+   "MAE": 20.428035,
+   "RMSE": 29.524933,
+   "MASE": 0.743714,
+   "CRPS": 13.462369,
+   "coverage80": 0.769231
+  },
+  {
+   "city": "Delhi",
+   "model": "lightgbm",
+   "h": 2,
+   "MAE": 25.184527,
+   "RMSE": 31.083603,
+   "MASE": 0.916012,
+   "CRPS": 15.804786,
+   "coverage80": 0.615385
+  },
+  {
+   "city": "Delhi",
+   "model": "lightgbm",
+   "h": 3,
+   "MAE": 27.026521,
+   "RMSE": 35.072664,
+   "MASE": 0.982356,
+   "CRPS": 17.390932,
+   "coverage80": 0.576923
+  },
+  {
+   "city": "Delhi",
+   "model": "lightgbm",
+   "h": 4,
+   "MAE": 26.773844,
+   "RMSE": 40.054962,
+   "MASE": 0.968488,
+   "CRPS": 17.92493,
+   "coverage80": 0.711538
+  },
+  {
+   "city": "Delhi",
+   "model": "lightgbm",
+   "h": 5,
+   "MAE": 27.144413,
+   "RMSE": 36.807458,
+   "MASE": 0.985929,
+   "CRPS": 18.350124,
+   "coverage80": 0.634615
+  },
+  {
+   "city": "Delhi",
+   "model": "lightgbm",
+   "h": 6,
+   "MAE": 26.108498,
+   "RMSE": 34.793326,
+   "MASE": 0.947703,
+   "CRPS": 17.205088,
+   "coverage80": 0.634615
+  },
+  {
+   "city": "Delhi",
+   "model": "lightgbm",
+   "h": 7,
+   "MAE": 27.901098,
+   "RMSE": 37.918708,
+   "MASE": 1.014453,
+   "CRPS": 18.557414,
+   "coverage80": 0.576923
+  },
+  {
+   "city": "Kanpur",
+   "model": "lightgbm",
+   "h": 1,
+   "MAE": 14.435917,
+   "RMSE": 19.405007,
+   "MASE": 0.700816,
+   "CRPS": 9.346252,
+   "coverage80": 0.711538
+  },
+  {
+   "city": "Kanpur",
+   "model": "lightgbm",
+   "h": 2,
+   "MAE": 16.496802,
+   "RMSE": 24.807806,
+   "MASE": 0.798588,
+   "CRPS": 11.2638,
+   "coverage80": 0.711538
+  },
+  {
+   "city": "Kanpur",
+   "model": "lightgbm",
+   "h": 3,
+   "MAE": 18.955887,
+   "RMSE": 27.888059,
+   "MASE": 0.918093,
+   "CRPS": 13.145013,
+   "coverage80": 0.673077
+  },
+  {
+   "city": "Kanpur",
+   "model": "lightgbm",
+   "h": 4,
+   "MAE": 18.758348,
+   "RMSE": 26.795024,
+   "MASE": 0.910275,
+   "CRPS": 12.355145,
+   "coverage80": 0.634615
+  },
+  {
+   "city": "Kanpur",
+   "model": "lightgbm",
+   "h": 5,
+   "MAE": 20.127396,
+   "RMSE": 27.186398,
+   "MASE": 0.978134,
+   "CRPS": 13.437952,
+   "coverage80": 0.615385
+  },
+  {
+   "city": "Kanpur",
+   "model": "lightgbm",
+   "h": 6,
+   "MAE": 19.560333,
+   "RMSE": 26.119717,
+   "MASE": 0.949918,
+   "CRPS": 12.795695,
+   "coverage80": 0.692308
+  },
+  {
+   "city": "Kanpur",
+   "model": "lightgbm",
+   "h": 7,
+   "MAE": 24.290837,
+   "RMSE": 32.437731,
+   "MASE": 1.179482,
+   "CRPS": 16.013128,
+   "coverage80": 0.480769
+  },
+  {
+   "city": "Delhi",
+   "model": "chronos_bolt_small",
+   "h": 1,
+   "MAE": 14.952644,
+   "RMSE": 19.981396,
+   "MASE": 0.543925,
+   "CRPS": 9.397531,
+   "coverage80": 0.884615
+  },
+  {
+   "city": "Delhi",
+   "model": "chronos_bolt_small",
+   "h": 2,
+   "MAE": 22.597642,
+   "RMSE": 30.348903,
+   "MASE": 0.819952,
+   "CRPS": 13.959138,
+   "coverage80": 0.788462
+  },
+  {
+   "city": "Delhi",
+   "model": "chronos_bolt_small",
+   "h": 3,
+   "MAE": 24.743063,
+   "RMSE": 35.919984,
+   "MASE": 0.897363,
+   "CRPS": 15.977114,
+   "coverage80": 0.846154
+  },
+  {
+   "city": "Delhi",
+   "model": "chronos_bolt_small",
+   "h": 4,
+   "MAE": 27.211856,
+   "RMSE": 42.55232,
+   "MASE": 0.984011,
+   "CRPS": 17.778455,
+   "coverage80": 0.826923
+  },
+  {
+   "city": "Delhi",
+   "model": "chronos_bolt_small",
+   "h": 5,
+   "MAE": 29.008975,
+   "RMSE": 38.680175,
+   "MASE": 1.053485,
+   "CRPS": 18.085281,
+   "coverage80": 0.75
+  },
+  {
+   "city": "Delhi",
+   "model": "chronos_bolt_small",
+   "h": 6,
+   "MAE": 26.427223,
+   "RMSE": 34.382627,
+   "MASE": 0.961096,
+   "CRPS": 16.665608,
+   "coverage80": 0.807692
+  },
+  {
+   "city": "Delhi",
+   "model": "chronos_bolt_small",
+   "h": 7,
+   "MAE": 28.2565,
+   "RMSE": 37.84258,
+   "MASE": 1.028784,
+   "CRPS": 17.873454,
+   "coverage80": 0.711538
+  },
+  {
+   "city": "Kanpur",
+   "model": "chronos_bolt_small",
+   "h": 1,
+   "MAE": 14.498227,
+   "RMSE": 19.071759,
+   "MASE": 0.701313,
+   "CRPS": 8.885446,
+   "coverage80": 0.769231
+  },
+  {
+   "city": "Kanpur",
+   "model": "chronos_bolt_small",
+   "h": 2,
+   "MAE": 20.303369,
+   "RMSE": 28.003377,
+   "MASE": 0.981061,
+   "CRPS": 12.790121,
+   "coverage80": 0.730769
+  },
+  {
+   "city": "Kanpur",
+   "model": "chronos_bolt_small",
+   "h": 3,
+   "MAE": 21.315996,
+   "RMSE": 30.097415,
+   "MASE": 1.029846,
+   "CRPS": 13.59957,
+   "coverage80": 0.692308
+  },
+  {
+   "city": "Kanpur",
+   "model": "chronos_bolt_small",
+   "h": 4,
+   "MAE": 20.595906,
+   "RMSE": 27.736689,
+   "MASE": 0.997124,
+   "CRPS": 12.914172,
+   "coverage80": 0.711538
+  },
+  {
+   "city": "Kanpur",
+   "model": "chronos_bolt_small",
+   "h": 5,
+   "MAE": 21.01695,
+   "RMSE": 28.18442,
+   "MASE": 1.021049,
+   "CRPS": 13.500204,
+   "coverage80": 0.711538
+  },
+  {
+   "city": "Kanpur",
+   "model": "chronos_bolt_small",
+   "h": 6,
+   "MAE": 20.867181,
+   "RMSE": 28.36303,
+   "MASE": 1.012537,
+   "CRPS": 13.634966,
+   "coverage80": 0.769231
+  },
+  {
+   "city": "Kanpur",
+   "model": "chronos_bolt_small",
+   "h": 7,
+   "MAE": 24.235846,
+   "RMSE": 31.145323,
+   "MASE": 1.177691,
+   "CRPS": 15.13856,
+   "coverage80": 0.673077
+  },
+  {
+   "city": "Delhi",
+   "model": "chronos_bolt_base",
+   "h": 1,
+   "MAE": 15.124035,
+   "RMSE": 21.073238,
+   "MASE": 0.549716,
+   "CRPS": 9.826259,
+   "coverage80": 0.865385
+  },
+  {
+   "city": "Delhi",
+   "model": "chronos_bolt_base",
+   "h": 2,
+   "MAE": 21.97841,
+   "RMSE": 29.33194,
+   "MASE": 0.797419,
+   "CRPS": 13.493016,
+   "coverage80": 0.788462
+  },
+  {
+   "city": "Delhi",
+   "model": "chronos_bolt_base",
+   "h": 3,
+   "MAE": 24.267142,
+   "RMSE": 34.813402,
+   "MASE": 0.880042,
+   "CRPS": 15.786132,
+   "coverage80": 0.846154
+  },
+  {
+   "city": "Delhi",
+   "model": "chronos_bolt_base",
+   "h": 4,
+   "MAE": 26.870771,
+   "RMSE": 42.753011,
+   "MASE": 0.971692,
+   "CRPS": 17.549481,
+   "coverage80": 0.884615
+  },
+  {
+   "city": "Delhi",
+   "model": "chronos_bolt_base",
+   "h": 5,
+   "MAE": 28.849206,
+   "RMSE": 38.908241,
+   "MASE": 1.04712,
+   "CRPS": 17.954783,
+   "coverage80": 0.75
+  },
+  {
+   "city": "Delhi",
+   "model": "chronos_bolt_base",
+   "h": 6,
+   "MAE": 26.430621,
+   "RMSE": 35.180265,
+   "MASE": 0.960162,
+   "CRPS": 16.922401,
+   "coverage80": 0.788462
+  },
+  {
+   "city": "Delhi",
+   "model": "chronos_bolt_base",
+   "h": 7,
+   "MAE": 28.09979,
+   "RMSE": 38.255922,
+   "MASE": 1.022976,
+   "CRPS": 17.886308,
+   "coverage80": 0.769231
+  },
+  {
+   "city": "Kanpur",
+   "model": "chronos_bolt_base",
+   "h": 1,
+   "MAE": 13.794046,
+   "RMSE": 18.548325,
+   "MASE": 0.667916,
+   "CRPS": 8.653958,
+   "coverage80": 0.75
+  },
+  {
+   "city": "Kanpur",
+   "model": "chronos_bolt_base",
+   "h": 2,
+   "MAE": 20.125348,
+   "RMSE": 27.385353,
+   "MASE": 0.97302,
+   "CRPS": 12.183168,
+   "coverage80": 0.730769
+  },
+  {
+   "city": "Kanpur",
+   "model": "chronos_bolt_base",
+   "h": 3,
+   "MAE": 20.892167,
+   "RMSE": 29.330511,
+   "MASE": 1.00986,
+   "CRPS": 13.180142,
+   "coverage80": 0.692308
+  },
+  {
+   "city": "Kanpur",
+   "model": "chronos_bolt_base",
+   "h": 4,
+   "MAE": 20.556831,
+   "RMSE": 27.565431,
+   "MASE": 0.995835,
+   "CRPS": 12.857966,
+   "coverage80": 0.730769
+  },
+  {
+   "city": "Kanpur",
+   "model": "chronos_bolt_base",
+   "h": 5,
+   "MAE": 21.393071,
+   "RMSE": 28.467427,
+   "MASE": 1.038715,
+   "CRPS": 13.295954,
+   "coverage80": 0.653846
+  },
+  {
+   "city": "Kanpur",
+   "model": "chronos_bolt_base",
+   "h": 6,
+   "MAE": 20.186179,
+   "RMSE": 28.214862,
+   "MASE": 0.980495,
+   "CRPS": 13.502944,
+   "coverage80": 0.788462
+  },
+  {
+   "city": "Kanpur",
+   "model": "chronos_bolt_base",
+   "h": 7,
+   "MAE": 24.210067,
+   "RMSE": 31.846878,
+   "MASE": 1.176754,
+   "CRPS": 15.1111,
+   "coverage80": 0.692308
+  },
+  {
+   "city": "Delhi",
+   "model": "timesfm_2p5",
+   "h": 1,
+   "MAE": 15.293215,
+   "RMSE": 21.370557,
+   "MASE": 0.556981,
+   "CRPS": 10.241734,
+   "coverage80": 0.865385
+  },
+  {
+   "city": "Delhi",
+   "model": "timesfm_2p5",
+   "h": 2,
+   "MAE": 23.481252,
+   "RMSE": 29.472917,
+   "MASE": 0.852532,
+   "CRPS": 13.786159,
+   "coverage80": 0.692308
+  },
+  {
+   "city": "Delhi",
+   "model": "timesfm_2p5",
+   "h": 3,
+   "MAE": 25.668635,
+   "RMSE": 33.97776,
+   "MASE": 0.931813,
+   "CRPS": 15.609343,
+   "coverage80": 0.846154
+  },
+  {
+   "city": "Delhi",
+   "model": "timesfm_2p5",
+   "h": 4,
+   "MAE": 24.386552,
+   "RMSE": 39.008658,
+   "MASE": 0.882019,
+   "CRPS": 16.389852,
+   "coverage80": 0.826923
+  },
+  {
+   "city": "Delhi",
+   "model": "timesfm_2p5",
+   "h": 5,
+   "MAE": 26.42816,
+   "RMSE": 36.677723,
+   "MASE": 0.960655,
+   "CRPS": 17.343754,
+   "coverage80": 0.769231
+  },
+  {
+   "city": "Delhi",
+   "model": "timesfm_2p5",
+   "h": 6,
+   "MAE": 25.022538,
+   "RMSE": 33.604265,
+   "MASE": 0.909418,
+   "CRPS": 16.209582,
+   "coverage80": 0.769231
+  },
+  {
+   "city": "Delhi",
+   "model": "timesfm_2p5",
+   "h": 7,
+   "MAE": 27.949994,
+   "RMSE": 37.167683,
+   "MASE": 1.017394,
+   "CRPS": 17.874901,
+   "coverage80": 0.711538
+  },
+  {
+   "city": "Kanpur",
+   "model": "timesfm_2p5",
+   "h": 1,
+   "MAE": 13.198244,
+   "RMSE": 18.118828,
+   "MASE": 0.639321,
+   "CRPS": 8.622124,
+   "coverage80": 0.75
+  },
+  {
+   "city": "Kanpur",
+   "model": "timesfm_2p5",
+   "h": 2,
+   "MAE": 19.216085,
+   "RMSE": 26.567584,
+   "MASE": 0.929199,
+   "CRPS": 12.17746,
+   "coverage80": 0.730769
+  },
+  {
+   "city": "Kanpur",
+   "model": "timesfm_2p5",
+   "h": 3,
+   "MAE": 20.326479,
+   "RMSE": 29.01911,
+   "MASE": 0.982872,
+   "CRPS": 13.100587,
+   "coverage80": 0.673077
+  },
+  {
+   "city": "Kanpur",
+   "model": "timesfm_2p5",
+   "h": 4,
+   "MAE": 19.447212,
+   "RMSE": 26.656287,
+   "MASE": 0.942294,
+   "CRPS": 12.037693,
+   "coverage80": 0.730769
+  },
+  {
+   "city": "Kanpur",
+   "model": "timesfm_2p5",
+   "h": 5,
+   "MAE": 20.09111,
+   "RMSE": 26.549374,
+   "MASE": 0.976299,
+   "CRPS": 12.34702,
+   "coverage80": 0.769231
+  },
+  {
+   "city": "Kanpur",
+   "model": "timesfm_2p5",
+   "h": 6,
+   "MAE": 18.16094,
+   "RMSE": 24.839498,
+   "MASE": 0.882537,
+   "CRPS": 11.835817,
+   "coverage80": 0.730769
+  },
+  {
+   "city": "Kanpur",
+   "model": "timesfm_2p5",
+   "h": 7,
+   "MAE": 21.905394,
+   "RMSE": 29.117305,
+   "MASE": 1.064505,
+   "CRPS": 14.11841,
+   "coverage80": 0.711538
+  }
+ ],
+ "diebold_mariano": [
+  {
+   "h": 1,
+   "city": "Delhi",
+   "model": "persistence",
+   "versus": "seasonal_naive",
+   "stat": -4.922077,
+   "p": 9e-06,
+   "mae_difference": -22.946538
+  },
+  {
+   "h": 1,
+   "city": "Delhi",
+   "model": "climatology",
+   "versus": "seasonal_naive",
+   "stat": -1.402446,
+   "p": 0.16684,
+   "mae_difference": -6.470533
+  },
+  {
+   "h": 1,
+   "city": "Delhi",
+   "model": "lightgbm",
+   "versus": "seasonal_naive",
+   "stat": -3.935141,
+   "p": 0.000252,
+   "mae_difference": -17.672927
+  },
+  {
+   "h": 1,
+   "city": "Delhi",
+   "model": "chronos_bolt_small",
+   "versus": "seasonal_naive",
+   "stat": -5.197113,
+   "p": 4e-06,
+   "mae_difference": -23.148317
+  },
+  {
+   "h": 1,
+   "city": "Delhi",
+   "model": "chronos_bolt_base",
+   "versus": "seasonal_naive",
+   "stat": -5.001151,
+   "p": 7e-06,
+   "mae_difference": -22.976927
+  },
+  {
+   "h": 1,
+   "city": "Delhi",
+   "model": "timesfm_2p5",
+   "versus": "seasonal_naive",
+   "stat": -5.027471,
+   "p": 6e-06,
+   "mae_difference": -22.807746
+  },
+  {
+   "h": 1,
+   "city": "Delhi",
+   "model": "chronos_bolt_small",
+   "versus": "lightgbm",
+   "stat": -2.425525,
+   "p": 0.018864,
+   "mae_difference": -5.47539
+  },
+  {
+   "h": 1,
+   "city": "Delhi",
+   "model": "chronos_bolt_base",
+   "versus": "lightgbm",
+   "stat": -2.323809,
+   "p": 0.024158,
+   "mae_difference": -5.304
+  },
+  {
+   "h": 1,
+   "city": "Kanpur",
+   "model": "persistence",
+   "versus": "seasonal_naive",
+   "stat": -3.924782,
+   "p": 0.000261,
+   "mae_difference": -13.737885
+  },
+  {
+   "h": 1,
+   "city": "Kanpur",
+   "model": "climatology",
+   "versus": "seasonal_naive",
+   "stat": -2.431263,
+   "p": 0.018599,
+   "mae_difference": -8.103837
+  },
+  {
+   "h": 1,
+   "city": "Kanpur",
+   "model": "lightgbm",
+   "versus": "seasonal_naive",
+   "stat": -4.262793,
+   "p": 8.7e-05,
+   "mae_difference": -14.15889
+  },
+  {
+   "h": 1,
+   "city": "Kanpur",
+   "model": "chronos_bolt_small",
+   "versus": "seasonal_naive",
+   "stat": -4.105845,
+   "p": 0.000146,
+   "mae_difference": -14.096581
+  },
+  {
+   "h": 1,
+   "city": "Kanpur",
+   "model": "chronos_bolt_base",
+   "versus": "seasonal_naive",
+   "stat": -4.257365,
+   "p": 8.9e-05,
+   "mae_difference": -14.800762
+  },
+  {
+   "h": 1,
+   "city": "Kanpur",
+   "model": "timesfm_2p5",
+   "versus": "seasonal_naive",
+   "stat": -4.338336,
+   "p": 6.8e-05,
+   "mae_difference": -15.396563
+  },
+  {
+   "h": 1,
+   "city": "Kanpur",
+   "model": "chronos_bolt_small",
+   "versus": "lightgbm",
+   "stat": 0.038096,
+   "p": 0.96976,
+   "mae_difference": 0.06231
+  },
+  {
+   "h": 1,
+   "city": "Kanpur",
+   "model": "chronos_bolt_base",
+   "versus": "lightgbm",
+   "stat": -0.378214,
+   "p": 0.706841,
+   "mae_difference": -0.641871
+  },
+  {
+   "h": 1,
+   "city": "Both",
+   "model": "persistence",
+   "versus": "seasonal_naive",
+   "stat": -5.505709,
+   "p": 1e-06,
+   "mae_difference": -18.342212
+  },
+  {
+   "h": 1,
+   "city": "Both",
+   "model": "climatology",
+   "versus": "seasonal_naive",
+   "stat": -2.039682,
+   "p": 0.046578,
+   "mae_difference": -7.287185
+  },
+  {
+   "h": 1,
+   "city": "Both",
+   "model": "lightgbm",
+   "versus": "seasonal_naive",
+   "stat": -4.701918,
+   "p": 2e-05,
+   "mae_difference": -15.915909
+  },
+  {
+   "h": 1,
+   "city": "Both",
+   "model": "chronos_bolt_small",
+   "versus": "seasonal_naive",
+   "stat": -5.738872,
+   "p": 1e-06,
+   "mae_difference": -18.622449
+  },
+  {
+   "h": 1,
+   "city": "Both",
+   "model": "chronos_bolt_base",
+   "versus": "seasonal_naive",
+   "stat": -5.652532,
+   "p": 1e-06,
+   "mae_difference": -18.888844
+  },
+  {
+   "h": 1,
+   "city": "Both",
+   "model": "timesfm_2p5",
+   "versus": "seasonal_naive",
+   "stat": -5.649428,
+   "p": 1e-06,
+   "mae_difference": -19.102155
+  },
+  {
+   "h": 1,
+   "city": "Both",
+   "model": "chronos_bolt_small",
+   "versus": "lightgbm",
+   "stat": -1.685603,
+   "p": 0.097982,
+   "mae_difference": -2.70654
+  },
+  {
+   "h": 1,
+   "city": "Both",
+   "model": "chronos_bolt_base",
+   "versus": "lightgbm",
+   "stat": -1.770875,
+   "p": 0.082558,
+   "mae_difference": -2.972936
+  },
+  {
+   "h": 7,
+   "city": "Delhi",
+   "model": "persistence",
+   "versus": "seasonal_naive",
+   "stat": null,
+   "p": null,
+   "mae_difference": 0.0
+  },
+  {
+   "h": 7,
+   "city": "Delhi",
+   "model": "climatology",
+   "versus": "seasonal_naive",
+   "stat": -0.631582,
+   "p": 0.530481,
+   "mae_difference": -3.023102
+  },
+  {
+   "h": 7,
+   "city": "Delhi",
+   "model": "lightgbm",
+   "versus": "seasonal_naive",
+   "stat": -1.549353,
+   "p": 0.127481,
+   "mae_difference": -6.301979
+  },
+  {
+   "h": 7,
+   "city": "Delhi",
+   "model": "chronos_bolt_small",
+   "versus": "seasonal_naive",
+   "stat": -1.839955,
+   "p": 0.071598,
+   "mae_difference": -5.946577
+  },
+  {
+   "h": 7,
+   "city": "Delhi",
+   "model": "chronos_bolt_base",
+   "versus": "seasonal_naive",
+   "stat": -1.882075,
+   "p": 0.065538,
+   "mae_difference": -6.103287
+  },
+  {
+   "h": 7,
+   "city": "Delhi",
+   "model": "timesfm_2p5",
+   "versus": "seasonal_naive",
+   "stat": -1.641722,
+   "p": 0.106801,
+   "mae_difference": -6.253083
+  },
+  {
+   "h": 7,
+   "city": "Delhi",
+   "model": "chronos_bolt_small",
+   "versus": "lightgbm",
+   "stat": 0.208983,
+   "p": 0.835294,
+   "mae_difference": 0.355402
+  },
+  {
+   "h": 7,
+   "city": "Delhi",
+   "model": "chronos_bolt_base",
+   "versus": "lightgbm",
+   "stat": 0.117243,
+   "p": 0.907128,
+   "mae_difference": 0.198692
+  },
+  {
+   "h": 7,
+   "city": "Kanpur",
+   "model": "persistence",
+   "versus": "seasonal_naive",
+   "stat": null,
+   "p": null,
+   "mae_difference": 0.0
+  },
+  {
+   "h": 7,
+   "city": "Kanpur",
+   "model": "climatology",
+   "versus": "seasonal_naive",
+   "stat": -3.121355,
+   "p": 0.002963,
+   "mae_difference": -10.337265
+  },
+  {
+   "h": 7,
+   "city": "Kanpur",
+   "model": "lightgbm",
+   "versus": "seasonal_naive",
+   "stat": -3.136478,
+   "p": 0.002838,
+   "mae_difference": -8.076856
+  },
+  {
+   "h": 7,
+   "city": "Kanpur",
+   "model": "chronos_bolt_small",
+   "versus": "seasonal_naive",
+   "stat": -3.698857,
+   "p": 0.000531,
+   "mae_difference": -8.131846
+  },
+  {
+   "h": 7,
+   "city": "Kanpur",
+   "model": "chronos_bolt_base",
+   "versus": "seasonal_naive",
+   "stat": -3.759889,
+   "p": 0.000439,
+   "mae_difference": -8.157625
+  },
+  {
+   "h": 7,
+   "city": "Kanpur",
+   "model": "timesfm_2p5",
+   "versus": "seasonal_naive",
+   "stat": -3.636586,
+   "p": 0.000643,
+   "mae_difference": -10.462298
+  },
+  {
+   "h": 7,
+   "city": "Kanpur",
+   "model": "chronos_bolt_small",
+   "versus": "lightgbm",
+   "stat": -0.037176,
+   "p": 0.97049,
+   "mae_difference": -0.05499
+  },
+  {
+   "h": 7,
+   "city": "Kanpur",
+   "model": "chronos_bolt_base",
+   "versus": "lightgbm",
+   "stat": -0.057893,
+   "p": 0.95406,
+   "mae_difference": -0.080769
+  },
+  {
+   "h": 7,
+   "city": "Both",
+   "model": "persistence",
+   "versus": "seasonal_naive",
+   "stat": null,
+   "p": null,
+   "mae_difference": 0.0
+  },
+  {
+   "h": 7,
+   "city": "Both",
+   "model": "climatology",
+   "versus": "seasonal_naive",
+   "stat": -1.995394,
+   "p": 0.051355,
+   "mae_difference": -6.680184
+  },
+  {
+   "h": 7,
+   "city": "Both",
+   "model": "lightgbm",
+   "versus": "seasonal_naive",
+   "stat": -2.532242,
+   "p": 0.014455,
+   "mae_difference": -7.189417
+  },
+  {
+   "h": 7,
+   "city": "Both",
+   "model": "chronos_bolt_small",
+   "versus": "seasonal_naive",
+   "stat": -3.132923,
+   "p": 0.002867,
+   "mae_difference": -7.039212
+  },
+  {
+   "h": 7,
+   "city": "Both",
+   "model": "chronos_bolt_base",
+   "versus": "seasonal_naive",
+   "stat": -3.099316,
+   "p": 0.003154,
+   "mae_difference": -7.130456
+  },
+  {
+   "h": 7,
+   "city": "Both",
+   "model": "timesfm_2p5",
+   "versus": "seasonal_naive",
+   "stat": -2.888809,
+   "p": 0.005663,
+   "mae_difference": -8.35769
+  },
+  {
+   "h": 7,
+   "city": "Both",
+   "model": "chronos_bolt_small",
+   "versus": "lightgbm",
+   "stat": 0.109346,
+   "p": 0.913357,
+   "mae_difference": 0.150206
+  },
+  {
+   "h": 7,
+   "city": "Both",
+   "model": "chronos_bolt_base",
+   "versus": "lightgbm",
+   "stat": 0.044111,
+   "p": 0.964988,
+   "mae_difference": 0.058962
+  }
+ ]
+}
