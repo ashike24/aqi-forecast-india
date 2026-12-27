@@ -167,6 +167,45 @@ Absolute-error loss, Harvey-Leybourne-Newbold correction, two-sided p-values fro
 The example origins sit at fixed positions in the test year and were not picked by
 how well the forecast did.
 
+## Findings
+
+1. **TimesFM 2.5 was the most accurate overall, by a small margin.** Its MASE was
+   0.895, against 0.928 for LightGBM and 0.934 for Chronos-Bolt base. TimesFM was
+   tested only against seasonal naive, so its lead over LightGBM is not shown to be
+   statistically significant.
+2. **One day ahead in Delhi, the foundation models barely improved on persistence.**
+   MAE was 15.29 for TimesFM, 14.95 for Chronos-Bolt small and 15.15 for persistence.
+   They pull ahead of persistence from day 3 onwards.
+3. **Chronos-Bolt and LightGBM were hard to separate.** Chronos-Bolt base was better
+   for Delhi one day ahead (15.12 against 20.43, p=0.024). There was no significant
+   difference for Kanpur, or for either city at 7 days. With this many tests, one
+   p-value of that size is weak evidence.
+4. **Climatology is a strong baseline for Kanpur.** It had the lowest MAE of any model
+   at days 4 to 6, and its overall MAE of 19.18 was close to TimesFM's 18.91.
+5. **Most intervals were too narrow.** Nominal 80% intervals covered 75.5% of outcomes
+   for TimesFM and only 64.6% for LightGBM. Chronos-Bolt was close to 80% in Delhi but
+   covered about 72% in Kanpur.
+
+## Limitations
+
+- PM2.5 comes from the CAMS model rather than ground stations.
+- Only two cities are covered, and both are on the Indo-Gangetic Plain.
+- The backtest covers 12 months, so each season appears once.
+- With weekly origins there are 52 forecasts per city at each horizon, which limits
+  what the tests can detect. All origins fall on the same weekday, so each horizon
+  always lands on the same day of the week.
+- The dashboard model was chosen on the same backtest that is reported here, so its
+  scores may be slightly optimistic.
+- LightGBM was not tuned and does not use weather forecasts, which could help it.
+
+## Next steps
+
+- Use ground-station data, for example from CPCB monitors, as the target.
+- Add more cities.
+- Fine-tune Chronos on Indian air-quality series, and try the newer Chronos-3.
+- Feed archived weather forecasts to the models that accept covariates.
+- Calibrate the intervals, for example with conformal prediction.
+
 ## Run it
 
 Needs Windows PowerShell and Python 3.12. No API key is required.
